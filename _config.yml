@@ -1,0 +1,2 @@
+# Publica também a pasta .well-known (verificação do app Android ScriptQuest)
+include: [".well-known"]
