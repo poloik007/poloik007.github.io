@@ -1,0 +1,5 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "io.github.poloik007.scriptquest",
+              "sha256_cert_fingerprints": ["76:BA:3C:49:96:04:C1:45:61:9B:45:67:09:7A:74:23:06:F0:61:49:44:15:E6:85:3B:E1:9E:6A:29:9D:54:E4"] }
+}]
