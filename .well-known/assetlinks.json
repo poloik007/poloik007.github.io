@@ -1,7 +1,7 @@
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": { "namespace": "android_app", "package_name": "com.cartavivagame",
-              "sha256_cert_fingerprints": ["76:BA:3C:49:96:04:C1:45:61:9B:45:67:09:7A:74:23:06:F0:61:49:44:15:E6:85:3B:E1:9E:6A:29:9D:54:E4", "EA:6A:EA:43:F2:73:4D:D4:F0:07:9C:74:66:1D:D8:D3:9E:34:7B:29:9A:BA:65:3E:19:79:BF:BE:FA:01:4C:E4"] }
+              "sha256_cert_fingerprints": ["76:BA:3C:49:96:04:C1:45:61:9B:45:67:09:7A:74:23:06:F0:61:49:44:15:E6:85:3B:E1:9E:6A:29:9D:54:E4", "EA:6A:EA:43:F2:73:4D:D4:F0:07:9C:74:66:1D:D8:D3:9E:34:7B:29:9A:BA:65:3E:19:79:BF:BE:FA:01:4C:E4", "FA:B9:02:3C:AD:FE:FE:83:0D:89:E7:2C:CE:E7:CF:BC:BF:8A:6F:5D:B1:3B:E7:E2:0B:48:C9:10:A9:2D:A7:72", "91:5D:08:31:09:5D:3E:D5:F0:72:A5:13:4E:15:71:A9:A7:E0:58:1F:8C:07:44:33:84:21:CE:AF:DD:95:21:43"] }
 }, {
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": { "namespace": "android_app", "package_name": "io.github.poloik007.scriptquest",
